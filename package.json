@@ -1,0 +1,18 @@
+{
+  "name": "bolao-copa-2026",
+  "version": "1.0.0",
+  "description": "Bolão da Copa do Mundo FIFA 2026 — backend + frontend",
+  "type": "commonjs",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "seed": "node server/seed.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}

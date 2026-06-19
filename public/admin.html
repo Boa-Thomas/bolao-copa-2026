@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolão 2026 · Organizador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- GATE -->
+  <section id="gateView" class="login">
+    <div class="login__card">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 14.9l-4.8 2.54.92-5.34L4.24 8.32l5.36-.78L12 2z" fill="currentColor"/></svg>
+        </div>
+        <div class="brand__text">
+          <span class="brand__kicker">Organizador</span>
+          <h1 class="brand__title">Resultados</h1>
+        </div>
+      </div>
+      <p class="login__lead">Lance o placar oficial de cada jogo. O ranking é recalculado automaticamente.</p>
+      <form id="gateForm" class="login__form" novalidate>
+        <label class="field">
+          <span class="field__label">Token de admin</span>
+          <input id="tokenInput" class="field__input" type="password" placeholder="cole o ADMIN_TOKEN" autocomplete="off" />
+        </label>
+        <p id="gateError" class="login__error" role="alert" hidden></p>
+        <button type="submit" id="gateSubmit" class="btn btn--primary btn--block">Entrar</button>
+      </form>
+      <p class="login__hint"><a class="appfoot__link" href="index.html">← voltar ao bolão</a></p>
+    </div>
+  </section>
+
+  <!-- ADMIN -->
+  <div id="adminView" class="app" hidden>
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <div class="brand__mark brand__mark--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 14.9l-4.8 2.54.92-5.34L4.24 8.32l5.36-.78L12 2z" fill="currentColor"/></svg>
+          </div>
+          <span class="topbar__title">Bolão <strong>2026</strong> · Resultados</span>
+        </div>
+        <div class="topbar__user">
+          <a href="index.html" class="btn btn--ghost btn--sm">Ver bolão</a>
+          <button id="gateLogout" class="btn btn--ghost btn--sm" type="button">Sair</button>
+        </div>
+      </div>
+    </header>
+    <main class="content">
+      <p class="section-hint">Preencha o placar final e clique em salvar. Para corrigir, basta salvar de novo; “Limpar” reabre o jogo.</p>
+      <div id="adminList" class="matches"><div class="empty">Carregando…</div></div>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

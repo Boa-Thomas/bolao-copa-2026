@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolão Copa 2026</title>
+  <meta name="description" content="Bolão da Copa do Mundo FIFA 2026 — palpite os placares dos próximos jogos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===================== LOGIN ===================== -->
+  <section id="loginView" class="login">
+    <div class="login__card">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 14.9l-4.8 2.54.92-5.34L4.24 8.32l5.36-.78L12 2z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand__text">
+          <span class="brand__kicker">FIFA World Cup</span>
+          <h1 class="brand__title">Bolão&nbsp;2026</h1>
+        </div>
+      </div>
+
+      <p class="login__lead">Palpite os placares, dispute com a galera e veja quem manda mais na Copa.</p>
+
+      <form id="loginForm" class="login__form" novalidate>
+        <label class="field">
+          <span class="field__label">Seu nome</span>
+          <input
+            id="nameInput"
+            class="field__input"
+            type="text"
+            name="name"
+            placeholder="Ex.: Thomas"
+            autocomplete="off"
+            maxlength="32"
+            required
+          />
+        </label>
+        <p id="loginError" class="login__error" role="alert" hidden></p>
+        <button type="submit" id="loginSubmit" class="btn btn--primary btn--block">Entrar no bolão</button>
+      </form>
+
+      <p class="login__hint">Sem senha. Seus palpites ficam salvos no servidor.</p>
+    </div>
+  </section>
+
+  <!-- ===================== APP ===================== -->
+  <div id="appView" class="app" hidden>
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <div class="brand__mark brand__mark--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 14.9l-4.8 2.54.92-5.34L4.24 8.32l5.36-.78L12 2z" fill="currentColor"/>
+            </svg>
+          </div>
+          <span class="topbar__title">Bolão <strong>2026</strong></span>
+        </div>
+        <div class="topbar__user">
+          <div class="avatar" id="userAvatar" aria-hidden="true">?</div>
+          <span class="topbar__name" id="userName">Convidado</span>
+          <button id="logoutBtn" class="btn btn--ghost btn--sm" type="button">Sair</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab is-active" data-tab="matches" role="tab" type="button">Próximos jogos</button>
+      <button class="tab" data-tab="ranking" role="tab" type="button">Ranking</button>
+    </nav>
+
+    <main class="content">
+      <!-- TAB: MATCHES -->
+      <section id="tab-matches" class="tabpanel" role="tabpanel">
+        <div class="progress">
+          <div class="progress__head">
+            <span class="progress__label">Palpites em jogos abertos</span>
+            <span class="progress__count"><strong id="progressDone">0</strong> de <span id="progressTotal">0</span></span>
+          </div>
+          <div class="progress__bar"><div class="progress__fill" id="progressFill"></div></div>
+        </div>
+        <div id="matchesList" class="matches" aria-busy="true">
+          <div class="empty">Carregando jogos…</div>
+        </div>
+      </section>
+
+      <!-- TAB: RANKING -->
+      <section id="tab-ranking" class="tabpanel" role="tabpanel" hidden>
+        <p class="section-hint" id="rankingHint">Pontuação: placar exato vale mais que acertar só o vencedor.</p>
+        <div id="rankingList" class="participants"></div>
+      </section>
+    </main>
+
+    <footer class="appfoot">
+      <a href="admin.html" class="appfoot__link">Área do organizador</a>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

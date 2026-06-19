@@ -1,0 +1,28 @@
+[Unit]
+Description=Bolão Copa 2026
+Documentation=https://github.com/  (ajuste se publicar)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bolao
+Group=bolao
+WorkingDirectory=/opt/bolao
+# Variáveis (ADMIN_TOKEN, PORT, HOST, BOLAO_DB...) vêm do arquivo abaixo.
+# O '-' faz o systemd não falhar se o arquivo ainda não existir.
+EnvironmentFile=-/opt/bolao/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/env node /opt/bolao/server/server.js
+Restart=on-failure
+RestartSec=3
+
+# Hardening básico
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/bolao/data
+
+[Install]
+WantedBy=multi-user.target

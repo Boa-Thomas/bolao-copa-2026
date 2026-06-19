@@ -1,0 +1,578 @@
+[
+  {
+    "id": "m01",
+    "group": "Grupo A",
+    "kickoff_utc": "2026-06-11T19:00:00Z",
+    "venue": "Estadio Azteca, Cidade do México",
+    "home": { "name": "México", "code": "mx" },
+    "away": { "name": "África do Sul", "code": "za" }
+  },
+  {
+    "id": "m02",
+    "group": "Grupo A",
+    "kickoff_utc": "2026-06-12T02:00:00Z",
+    "venue": "Estadio Akron, Zapopan",
+    "home": { "name": "Coreia do Sul", "code": "kr" },
+    "away": { "name": "Tchéquia", "code": "cz" }
+  },
+  {
+    "id": "m03",
+    "group": "Grupo B",
+    "kickoff_utc": "2026-06-12T19:00:00Z",
+    "venue": "BMO Field, Toronto",
+    "home": { "name": "Canadá", "code": "ca" },
+    "away": { "name": "Bósnia e Herzegovina", "code": "ba" }
+  },
+  {
+    "id": "m04",
+    "group": "Grupo D",
+    "kickoff_utc": "2026-06-13T01:00:00Z",
+    "venue": "SoFi Stadium, Inglewood",
+    "home": { "name": "Estados Unidos", "code": "us" },
+    "away": { "name": "Paraguai", "code": "py" }
+  },
+  {
+    "id": "m05",
+    "group": "Grupo B",
+    "kickoff_utc": "2026-06-13T19:00:00Z",
+    "venue": "Levi's Stadium, Santa Clara",
+    "home": { "name": "Catar", "code": "qa" },
+    "away": { "name": "Suíça", "code": "ch" }
+  },
+  {
+    "id": "m06",
+    "group": "Grupo C",
+    "kickoff_utc": "2026-06-13T22:00:00Z",
+    "venue": "MetLife Stadium, East Rutherford",
+    "home": { "name": "Brasil", "code": "br" },
+    "away": { "name": "Marrocos", "code": "ma" }
+  },
+  {
+    "id": "m07",
+    "group": "Grupo C",
+    "kickoff_utc": "2026-06-14T01:00:00Z",
+    "venue": "Gillette Stadium, Foxborough",
+    "home": { "name": "Haiti", "code": "ht" },
+    "away": { "name": "Escócia", "code": "gb-sct" }
+  },
+  {
+    "id": "m08",
+    "group": "Grupo D",
+    "kickoff_utc": "2026-06-14T04:00:00Z",
+    "venue": "BC Place, Vancouver",
+    "home": { "name": "Austrália", "code": "au" },
+    "away": { "name": "Turquia", "code": "tr" }
+  },
+  {
+    "id": "m09",
+    "group": "Grupo E",
+    "kickoff_utc": "2026-06-14T17:00:00Z",
+    "venue": "NRG Stadium, Houston",
+    "home": { "name": "Alemanha", "code": "de" },
+    "away": { "name": "Curaçao", "code": "cw" }
+  },
+  {
+    "id": "m10",
+    "group": "Grupo F",
+    "kickoff_utc": "2026-06-14T20:00:00Z",
+    "venue": "AT&T Stadium, Arlington",
+    "home": { "name": "Países Baixos", "code": "nl" },
+    "away": { "name": "Japão", "code": "jp" }
+  },
+  {
+    "id": "m11",
+    "group": "Grupo E",
+    "kickoff_utc": "2026-06-14T23:00:00Z",
+    "venue": "Lincoln Financial Field, Filadélfia",
+    "home": { "name": "Costa do Marfim", "code": "ci" },
+    "away": { "name": "Equador", "code": "ec" }
+  },
+  {
+    "id": "m12",
+    "group": "Grupo F",
+    "kickoff_utc": "2026-06-15T02:00:00Z",
+    "venue": "Estadio BBVA, Guadalupe",
+    "home": { "name": "Suécia", "code": "se" },
+    "away": { "name": "Tunísia", "code": "tn" }
+  },
+  {
+    "id": "m13",
+    "group": "Grupo H",
+    "kickoff_utc": "2026-06-15T16:00:00Z",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "home": { "name": "Espanha", "code": "es" },
+    "away": { "name": "Cabo Verde", "code": "cv" }
+  },
+  {
+    "id": "m14",
+    "group": "Grupo G",
+    "kickoff_utc": "2026-06-15T19:00:00Z",
+    "venue": "Lumen Field, Seattle",
+    "home": { "name": "Bélgica", "code": "be" },
+    "away": { "name": "Egito", "code": "eg" }
+  },
+  {
+    "id": "m15",
+    "group": "Grupo H",
+    "kickoff_utc": "2026-06-15T22:00:00Z",
+    "venue": "Hard Rock Stadium, Miami Gardens",
+    "home": { "name": "Arábia Saudita", "code": "sa" },
+    "away": { "name": "Uruguai", "code": "uy" }
+  },
+  {
+    "id": "m16",
+    "group": "Grupo G",
+    "kickoff_utc": "2026-06-16T01:00:00Z",
+    "venue": "SoFi Stadium, Inglewood",
+    "home": { "name": "Irã", "code": "ir" },
+    "away": { "name": "Nova Zelândia", "code": "nz" }
+  },
+  {
+    "id": "m17",
+    "group": "Grupo I",
+    "kickoff_utc": "2026-06-16T19:00:00Z",
+    "venue": "MetLife Stadium, East Rutherford",
+    "home": { "name": "França", "code": "fr" },
+    "away": { "name": "Senegal", "code": "sn" }
+  },
+  {
+    "id": "m18",
+    "group": "Grupo I",
+    "kickoff_utc": "2026-06-16T22:00:00Z",
+    "venue": "Gillette Stadium, Foxborough",
+    "home": { "name": "Iraque", "code": "iq" },
+    "away": { "name": "Noruega", "code": "no" }
+  },
+  {
+    "id": "m19",
+    "group": "Grupo J",
+    "kickoff_utc": "2026-06-17T01:00:00Z",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "home": { "name": "Argentina", "code": "ar" },
+    "away": { "name": "Argélia", "code": "dz" }
+  },
+  {
+    "id": "m20",
+    "group": "Grupo J",
+    "kickoff_utc": "2026-06-17T04:00:00Z",
+    "venue": "Levi's Stadium, Santa Clara",
+    "home": { "name": "Áustria", "code": "at" },
+    "away": { "name": "Jordânia", "code": "jo" }
+  },
+  {
+    "id": "m21",
+    "group": "Grupo K",
+    "kickoff_utc": "2026-06-17T17:00:00Z",
+    "venue": "NRG Stadium, Houston",
+    "home": { "name": "Portugal", "code": "pt" },
+    "away": { "name": "República Democrática do Congo", "code": "cd" }
+  },
+  {
+    "id": "m22",
+    "group": "Grupo L",
+    "kickoff_utc": "2026-06-17T20:00:00Z",
+    "venue": "AT&T Stadium, Arlington",
+    "home": { "name": "Inglaterra", "code": "gb-eng" },
+    "away": { "name": "Croácia", "code": "hr" }
+  },
+  {
+    "id": "m23",
+    "group": "Grupo L",
+    "kickoff_utc": "2026-06-17T23:00:00Z",
+    "venue": "BMO Field, Toronto",
+    "home": { "name": "Gana", "code": "gh" },
+    "away": { "name": "Panamá", "code": "pa" }
+  },
+  {
+    "id": "m24",
+    "group": "Grupo K",
+    "kickoff_utc": "2026-06-18T02:00:00Z",
+    "venue": "Estadio Azteca, Cidade do México",
+    "home": { "name": "Uzbequistão", "code": "uz" },
+    "away": { "name": "Colômbia", "code": "co" }
+  },
+  {
+    "id": "m25",
+    "group": "Grupo A",
+    "kickoff_utc": "2026-06-18T16:00:00Z",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "home": { "name": "Tchéquia", "code": "cz" },
+    "away": { "name": "África do Sul", "code": "za" }
+  },
+  {
+    "id": "m26",
+    "group": "Grupo B",
+    "kickoff_utc": "2026-06-18T19:00:00Z",
+    "venue": "SoFi Stadium, Inglewood",
+    "home": { "name": "Suíça", "code": "ch" },
+    "away": { "name": "Bósnia e Herzegovina", "code": "ba" }
+  },
+  {
+    "id": "m27",
+    "group": "Grupo B",
+    "kickoff_utc": "2026-06-18T22:00:00Z",
+    "venue": "BC Place, Vancouver",
+    "home": { "name": "Canadá", "code": "ca" },
+    "away": { "name": "Catar", "code": "qa" }
+  },
+  {
+    "id": "m28",
+    "group": "Grupo A",
+    "kickoff_utc": "2026-06-19T01:00:00Z",
+    "venue": "Estadio Akron, Zapopan",
+    "home": { "name": "México", "code": "mx" },
+    "away": { "name": "Coreia do Sul", "code": "kr" }
+  },
+  {
+    "id": "m29",
+    "group": "Grupo D",
+    "kickoff_utc": "2026-06-19T19:00:00Z",
+    "venue": "Lumen Field, Seattle",
+    "home": { "name": "Estados Unidos", "code": "us" },
+    "away": { "name": "Austrália", "code": "au" }
+  },
+  {
+    "id": "m30",
+    "group": "Grupo C",
+    "kickoff_utc": "2026-06-19T22:00:00Z",
+    "venue": "Gillette Stadium, Foxborough",
+    "home": { "name": "Escócia", "code": "gb-sct" },
+    "away": { "name": "Marrocos", "code": "ma" }
+  },
+  {
+    "id": "m31",
+    "group": "Grupo C",
+    "kickoff_utc": "2026-06-20T00:30:00Z",
+    "venue": "Lincoln Financial Field, Filadélfia",
+    "home": { "name": "Brasil", "code": "br" },
+    "away": { "name": "Haiti", "code": "ht" }
+  },
+  {
+    "id": "m32",
+    "group": "Grupo D",
+    "kickoff_utc": "2026-06-20T03:00:00Z",
+    "venue": "Levi's Stadium, Santa Clara",
+    "home": { "name": "Turquia", "code": "tr" },
+    "away": { "name": "Paraguai", "code": "py" }
+  },
+  {
+    "id": "m33",
+    "group": "Grupo F",
+    "kickoff_utc": "2026-06-20T17:00:00Z",
+    "venue": "NRG Stadium, Houston",
+    "home": { "name": "Países Baixos", "code": "nl" },
+    "away": { "name": "Suécia", "code": "se" }
+  },
+  {
+    "id": "m34",
+    "group": "Grupo E",
+    "kickoff_utc": "2026-06-20T20:00:00Z",
+    "venue": "BMO Field, Toronto",
+    "home": { "name": "Alemanha", "code": "de" },
+    "away": { "name": "Costa do Marfim", "code": "ci" }
+  },
+  {
+    "id": "m35",
+    "group": "Grupo E",
+    "kickoff_utc": "2026-06-21T00:00:00Z",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "home": { "name": "Equador", "code": "ec" },
+    "away": { "name": "Curaçao", "code": "cw" }
+  },
+  {
+    "id": "m36",
+    "group": "Grupo F",
+    "kickoff_utc": "2026-06-21T04:00:00Z",
+    "venue": "Estadio BBVA, Guadalupe",
+    "home": { "name": "Tunísia", "code": "tn" },
+    "away": { "name": "Japão", "code": "jp" }
+  },
+  {
+    "id": "m37",
+    "group": "Grupo H",
+    "kickoff_utc": "2026-06-21T16:00:00Z",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "home": { "name": "Espanha", "code": "es" },
+    "away": { "name": "Arábia Saudita", "code": "sa" }
+  },
+  {
+    "id": "m38",
+    "group": "Grupo G",
+    "kickoff_utc": "2026-06-21T19:00:00Z",
+    "venue": "SoFi Stadium, Inglewood",
+    "home": { "name": "Bélgica", "code": "be" },
+    "away": { "name": "Irã", "code": "ir" }
+  },
+  {
+    "id": "m39",
+    "group": "Grupo H",
+    "kickoff_utc": "2026-06-21T22:00:00Z",
+    "venue": "Hard Rock Stadium, Miami Gardens",
+    "home": { "name": "Uruguai", "code": "uy" },
+    "away": { "name": "Cabo Verde", "code": "cv" }
+  },
+  {
+    "id": "m40",
+    "group": "Grupo G",
+    "kickoff_utc": "2026-06-22T01:00:00Z",
+    "venue": "BC Place, Vancouver",
+    "home": { "name": "Nova Zelândia", "code": "nz" },
+    "away": { "name": "Egito", "code": "eg" }
+  },
+  {
+    "id": "m41",
+    "group": "Grupo J",
+    "kickoff_utc": "2026-06-22T17:00:00Z",
+    "venue": "AT&T Stadium, Arlington",
+    "home": { "name": "Argentina", "code": "ar" },
+    "away": { "name": "Áustria", "code": "at" }
+  },
+  {
+    "id": "m42",
+    "group": "Grupo I",
+    "kickoff_utc": "2026-06-22T21:00:00Z",
+    "venue": "Lincoln Financial Field, Filadélfia",
+    "home": { "name": "França", "code": "fr" },
+    "away": { "name": "Iraque", "code": "iq" }
+  },
+  {
+    "id": "m43",
+    "group": "Grupo I",
+    "kickoff_utc": "2026-06-23T00:00:00Z",
+    "venue": "MetLife Stadium, East Rutherford",
+    "home": { "name": "Noruega", "code": "no" },
+    "away": { "name": "Senegal", "code": "sn" }
+  },
+  {
+    "id": "m44",
+    "group": "Grupo J",
+    "kickoff_utc": "2026-06-23T03:00:00Z",
+    "venue": "Levi's Stadium, Santa Clara",
+    "home": { "name": "Jordânia", "code": "jo" },
+    "away": { "name": "Argélia", "code": "dz" }
+  },
+  {
+    "id": "m45",
+    "group": "Grupo K",
+    "kickoff_utc": "2026-06-23T17:00:00Z",
+    "venue": "NRG Stadium, Houston",
+    "home": { "name": "Portugal", "code": "pt" },
+    "away": { "name": "Uzbequistão", "code": "uz" }
+  },
+  {
+    "id": "m46",
+    "group": "Grupo L",
+    "kickoff_utc": "2026-06-23T20:00:00Z",
+    "venue": "Gillette Stadium, Foxborough",
+    "home": { "name": "Inglaterra", "code": "gb-eng" },
+    "away": { "name": "Gana", "code": "gh" }
+  },
+  {
+    "id": "m47",
+    "group": "Grupo L",
+    "kickoff_utc": "2026-06-23T23:00:00Z",
+    "venue": "BMO Field, Toronto",
+    "home": { "name": "Panamá", "code": "pa" },
+    "away": { "name": "Croácia", "code": "hr" }
+  },
+  {
+    "id": "m48",
+    "group": "Grupo K",
+    "kickoff_utc": "2026-06-24T02:00:00Z",
+    "venue": "Estadio Akron, Zapopan",
+    "home": { "name": "Colômbia", "code": "co" },
+    "away": { "name": "República Democrática do Congo", "code": "cd" }
+  },
+  {
+    "id": "m49",
+    "group": "Grupo B",
+    "kickoff_utc": "2026-06-24T19:00:00Z",
+    "venue": "BC Place, Vancouver",
+    "home": { "name": "Suíça", "code": "ch" },
+    "away": { "name": "Canadá", "code": "ca" }
+  },
+  {
+    "id": "m50",
+    "group": "Grupo B",
+    "kickoff_utc": "2026-06-24T19:00:00Z",
+    "venue": "Lumen Field, Seattle",
+    "home": { "name": "Bósnia e Herzegovina", "code": "ba" },
+    "away": { "name": "Catar", "code": "qa" }
+  },
+  {
+    "id": "m51",
+    "group": "Grupo C",
+    "kickoff_utc": "2026-06-24T22:00:00Z",
+    "venue": "Hard Rock Stadium, Miami Gardens",
+    "home": { "name": "Escócia", "code": "gb-sct" },
+    "away": { "name": "Brasil", "code": "br" }
+  },
+  {
+    "id": "m52",
+    "group": "Grupo C",
+    "kickoff_utc": "2026-06-24T22:00:00Z",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "home": { "name": "Marrocos", "code": "ma" },
+    "away": { "name": "Haiti", "code": "ht" }
+  },
+  {
+    "id": "m53",
+    "group": "Grupo A",
+    "kickoff_utc": "2026-06-25T01:00:00Z",
+    "venue": "Estadio Azteca, Cidade do México",
+    "home": { "name": "Tchéquia", "code": "cz" },
+    "away": { "name": "México", "code": "mx" }
+  },
+  {
+    "id": "m54",
+    "group": "Grupo A",
+    "kickoff_utc": "2026-06-25T01:00:00Z",
+    "venue": "Estadio BBVA, Guadalupe",
+    "home": { "name": "África do Sul", "code": "za" },
+    "away": { "name": "Coreia do Sul", "code": "kr" }
+  },
+  {
+    "id": "m55",
+    "group": "Grupo E",
+    "kickoff_utc": "2026-06-25T20:00:00Z",
+    "venue": "Lincoln Financial Field, Filadélfia",
+    "home": { "name": "Curaçao", "code": "cw" },
+    "away": { "name": "Costa do Marfim", "code": "ci" }
+  },
+  {
+    "id": "m56",
+    "group": "Grupo E",
+    "kickoff_utc": "2026-06-25T20:00:00Z",
+    "venue": "MetLife Stadium, East Rutherford",
+    "home": { "name": "Equador", "code": "ec" },
+    "away": { "name": "Alemanha", "code": "de" }
+  },
+  {
+    "id": "m57",
+    "group": "Grupo F",
+    "kickoff_utc": "2026-06-25T23:00:00Z",
+    "venue": "AT&T Stadium, Arlington",
+    "home": { "name": "Japão", "code": "jp" },
+    "away": { "name": "Suécia", "code": "se" }
+  },
+  {
+    "id": "m58",
+    "group": "Grupo F",
+    "kickoff_utc": "2026-06-25T23:00:00Z",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "home": { "name": "Tunísia", "code": "tn" },
+    "away": { "name": "Países Baixos", "code": "nl" }
+  },
+  {
+    "id": "m59",
+    "group": "Grupo D",
+    "kickoff_utc": "2026-06-26T02:00:00Z",
+    "venue": "SoFi Stadium, Inglewood",
+    "home": { "name": "Turquia", "code": "tr" },
+    "away": { "name": "Estados Unidos", "code": "us" }
+  },
+  {
+    "id": "m60",
+    "group": "Grupo D",
+    "kickoff_utc": "2026-06-26T02:00:00Z",
+    "venue": "Levi's Stadium, Santa Clara",
+    "home": { "name": "Paraguai", "code": "py" },
+    "away": { "name": "Austrália", "code": "au" }
+  },
+  {
+    "id": "m61",
+    "group": "Grupo I",
+    "kickoff_utc": "2026-06-26T19:00:00Z",
+    "venue": "Gillette Stadium, Foxborough",
+    "home": { "name": "Noruega", "code": "no" },
+    "away": { "name": "França", "code": "fr" }
+  },
+  {
+    "id": "m62",
+    "group": "Grupo I",
+    "kickoff_utc": "2026-06-26T19:00:00Z",
+    "venue": "BMO Field, Toronto",
+    "home": { "name": "Senegal", "code": "sn" },
+    "away": { "name": "Iraque", "code": "iq" }
+  },
+  {
+    "id": "m63",
+    "group": "Grupo H",
+    "kickoff_utc": "2026-06-27T00:00:00Z",
+    "venue": "NRG Stadium, Houston",
+    "home": { "name": "Cabo Verde", "code": "cv" },
+    "away": { "name": "Arábia Saudita", "code": "sa" }
+  },
+  {
+    "id": "m64",
+    "group": "Grupo H",
+    "kickoff_utc": "2026-06-27T00:00:00Z",
+    "venue": "Estadio Akron, Zapopan",
+    "home": { "name": "Uruguai", "code": "uy" },
+    "away": { "name": "Espanha", "code": "es" }
+  },
+  {
+    "id": "m65",
+    "group": "Grupo G",
+    "kickoff_utc": "2026-06-27T03:00:00Z",
+    "venue": "Lumen Field, Seattle",
+    "home": { "name": "Egito", "code": "eg" },
+    "away": { "name": "Irã", "code": "ir" }
+  },
+  {
+    "id": "m66",
+    "group": "Grupo G",
+    "kickoff_utc": "2026-06-27T03:00:00Z",
+    "venue": "BC Place, Vancouver",
+    "home": { "name": "Nova Zelândia", "code": "nz" },
+    "away": { "name": "Bélgica", "code": "be" }
+  },
+  {
+    "id": "m67",
+    "group": "Grupo L",
+    "kickoff_utc": "2026-06-27T21:00:00Z",
+    "venue": "MetLife Stadium, East Rutherford",
+    "home": { "name": "Panamá", "code": "pa" },
+    "away": { "name": "Inglaterra", "code": "gb-eng" }
+  },
+  {
+    "id": "m68",
+    "group": "Grupo L",
+    "kickoff_utc": "2026-06-27T21:00:00Z",
+    "venue": "Lincoln Financial Field, Filadélfia",
+    "home": { "name": "Croácia", "code": "hr" },
+    "away": { "name": "Gana", "code": "gh" }
+  },
+  {
+    "id": "m69",
+    "group": "Grupo K",
+    "kickoff_utc": "2026-06-27T23:30:00Z",
+    "venue": "Hard Rock Stadium, Miami Gardens",
+    "home": { "name": "Colômbia", "code": "co" },
+    "away": { "name": "Portugal", "code": "pt" }
+  },
+  {
+    "id": "m70",
+    "group": "Grupo K",
+    "kickoff_utc": "2026-06-27T23:30:00Z",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "home": { "name": "República Democrática do Congo", "code": "cd" },
+    "away": { "name": "Uzbequistão", "code": "uz" }
+  },
+  {
+    "id": "m71",
+    "group": "Grupo J",
+    "kickoff_utc": "2026-06-28T02:00:00Z",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "home": { "name": "Argélia", "code": "dz" },
+    "away": { "name": "Áustria", "code": "at" }
+  },
+  {
+    "id": "m72",
+    "group": "Grupo J",
+    "kickoff_utc": "2026-06-28T02:00:00Z",
+    "venue": "AT&T Stadium, Arlington",
+    "home": { "name": "Jordânia", "code": "jo" },
+    "away": { "name": "Argentina", "code": "ar" }
+  }
+]
