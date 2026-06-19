@@ -23,8 +23,46 @@
   font-synthesis: none;
 }
 
+/* ===================== DARK MODE ===================== */
+[data-theme="dark"] {
+  --bg: #0c0f14;
+  --surface: #151a22;
+  --surface-2: #1b212b;
+  --border: #262d38;
+  --border-strong: #343d4a;
+  --text: #eef1f5;
+  --text-soft: #a7b0bd;
+  --text-faint: #717b8a;
+  --accent: #16c98a;
+  --accent-deep: #12b97d;
+  --accent-soft: rgba(22, 201, 138, .15);
+  --ink: #283039;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .40);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, .50);
+  --shadow-lg: 0 18px 50px rgba(0, 0, 0, .60);
+}
+[data-theme="dark"] .topbar { background: rgba(12, 15, 20, .78); }
+[data-theme="dark"] .field__input:focus,
+[data-theme="dark"] .score__input:focus { background: var(--surface); }
+[data-theme="dark"] .match__badge--live { color: #f0a35e; background: rgba(240, 150, 50, .15); }
+[data-theme="dark"] .result__pill--miss { color: #f08a8a; background: rgba(220, 80, 80, .16); }
+[data-theme="dark"] .team__flag { box-shadow: 0 0 0 1px rgba(255, 255, 255, .10), var(--shadow-sm); }
+[data-theme="dark"] .login__error { color: #f08a8a; }
+
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+
+/* botão de ícone (toggle de tema) */
+.icon-btn {
+  width: 34px; height: 34px; padding: 0;
+  display: grid; place-items: center;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: transparent; color: var(--text-soft);
+  transition: color .18s ease, border-color .18s ease, background .18s ease;
+}
+.icon-btn:hover { color: var(--text); border-color: var(--text-faint); }
+.icon-btn svg { width: 18px; height: 18px; }
 
 html, body {
   margin: 0;

@@ -4,7 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bolão Copa 2026</title>
-  <meta name="description" content="Bolão da Copa do Mundo FIFA 2026 — palpite os placares dos próximos jogos." />
+  <meta name="description" content="Bolão da Copa do Mundo FIFA 2026 — palpite os placares dos próximos jogos e dispute o ranking ao vivo." />
+  <meta name="theme-color" content="#0c0f14" />
+
+  <!-- Preview ao compartilhar o link (Open Graph + Twitter) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bolão Copa 2026" />
+  <meta property="og:title" content="Bolão Copa 2026 ⚽" />
+  <meta property="og:description" content="Palpite os placares dos jogos da Copa 2026 e dispute o ranking ao vivo. Login só com o nome." />
+  <meta property="og:image" content="og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bolão Copa 2026" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bolão Copa 2026 ⚽" />
+  <meta name="twitter:description" content="Palpite os placares e dispute o ranking ao vivo." />
+  <meta name="twitter:image" content="og-image.png" />
+
+  <script src="theme.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -63,6 +80,7 @@
           <span class="topbar__title">Bolão <strong>2026</strong></span>
         </div>
         <div class="topbar__user">
+          <button class="icon-btn" type="button" data-theme-toggle aria-label="Alternar tema"></button>
           <div class="avatar" id="userAvatar" aria-hidden="true">?</div>
           <span class="topbar__name" id="userName">Convidado</span>
           <button id="logoutBtn" class="btn btn--ghost btn--sm" type="button">Sair</button>

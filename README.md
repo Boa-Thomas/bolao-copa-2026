@@ -67,6 +67,31 @@ Se `ADMIN_TOKEN` não for definido, um token aleatório é gerado e impresso no 
 | POST | `/api/admin/result` | X-Admin-Token | `{matchId,home,away}` |
 | DELETE | `/api/admin/result/:id` | X-Admin-Token | reabre o jogo |
 
+## Compartilhar a plataforma
+
+Imagem de preview pronta em [`public/og-image.png`](public/og-image.png)
+(1200×630) e as meta tags Open Graph/Twitter já estão no `index.html` — ao colar
+o link em apps que geram preview, aparece o card. (Fonte do card:
+`assets/og-card.html`.)
+
+> O preview **automático** só aparece se o app que monta o card conseguir
+> acessar a URL. Como a plataforma roda na sua tailnet (privada), crawlers
+> externos (WhatsApp etc.) não alcançam — nesse caso anexe a imagem
+> `og-image.png` e cole o texto abaixo, **ou** habilite `tailscale funnel` para
+> deixar público. Se publicar numa URL pública, troque `og:image` pela URL
+> absoluta da imagem.
+
+**Texto sugerido para divulgar (é só trocar o link):**
+
+> 🏆 *Bolão da Copa 2026* tá no ar!
+> Entra só com o seu nome, palpita o placar dos próximos jogos e dispute o
+> ranking ao vivo. Placar exato = 10 pts, acertar o vencedor = 5 pts.
+> Os palpites fecham no apito inicial de cada jogo — corre! 👇
+> https://SEU-LINK.ts.net
+
+Versão curta: *“Bolão da Copa 2026 ⚽ — entra com seu nome, palpita os placares e
+sobe no ranking. Palpite fecha no início do jogo. → SEU-LINK”*
+
 ## Deploy
 
 Veja [`deploy/DEPLOY.md`](deploy/DEPLOY.md) — passo a passo para LXC no Proxmox

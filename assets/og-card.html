@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Inter", sans-serif;
+    color: #eef1f5;
+    background:
+      radial-gradient(720px 460px at 86% 8%, rgba(22, 201, 138, .22), transparent 60%),
+      radial-gradient(620px 520px at 4% 100%, rgba(22, 201, 138, .10), transparent 55%),
+      linear-gradient(160deg, #0c0f14 0%, #0e151a 60%, #0b1512 100%);
+    position: relative;
+  }
+  .frame { padding: 74px 78px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+
+  .top { display: flex; align-items: center; gap: 22px; }
+  .mark {
+    width: 92px; height: 92px; border-radius: 24px;
+    background: linear-gradient(140deg, #16c98a, #0e9d6b);
+    display: grid; place-items: center;
+    box-shadow: 0 18px 44px rgba(22, 201, 138, .40);
+  }
+  .mark svg { width: 54px; height: 54px; color: #06140e; }
+  .kicker { font-size: 23px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #16c98a; }
+  .kicker small { display: block; color: #8a93a3; letter-spacing: .12em; font-size: 17px; font-weight: 600; margin-top: 6px; }
+
+  .mid { margin-top: 6px; }
+  .title { font-size: 138px; font-weight: 900; letter-spacing: -.045em; line-height: .92; }
+  .title b { color: #16c98a; }
+  .sub { font-size: 35px; font-weight: 500; color: #b8c0cc; margin-top: 22px; }
+
+  .bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; }
+  .flags { display: flex; gap: 13px; }
+  .flags img { width: 64px; height: 44px; border-radius: 7px; object-fit: cover; box-shadow: 0 0 0 1px rgba(255,255,255,.12), 0 8px 18px rgba(0,0,0,.45); }
+
+  .mock {
+    display: flex; align-items: center; gap: 16px;
+    background: rgba(21, 26, 34, .85);
+    border: 1px solid #2a323d;
+    border-radius: 20px;
+    padding: 18px 22px;
+    box-shadow: 0 20px 50px rgba(0,0,0,.5);
+  }
+  .mock img { width: 52px; height: 36px; border-radius: 6px; object-fit: cover; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+  .mock .abbr { font-size: 24px; font-weight: 800; color: #cdd4de; }
+  .box {
+    width: 56px; height: 56px; border-radius: 13px;
+    background: rgba(22, 201, 138, .15); border: 1.5px solid #16c98a;
+    color: #16c98a; font-size: 30px; font-weight: 900;
+    display: grid; place-items: center;
+  }
+  .x { color: #717b8a; font-size: 22px; font-weight: 800; }
+
+  .hosts { position: absolute; right: 78px; bottom: 30px; font-size: 19px; font-weight: 600; color: #6f7a89; letter-spacing: .02em; }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <div class="top">
+      <div class="mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 14.9l-4.8 2.54.92-5.34L4.24 8.32l5.36-.78L12 2z" fill="currentColor"/></svg>
+      </div>
+      <div class="kicker">FIFA World Cup<small>USA · Canadá · México · 2026</small></div>
+    </div>
+
+    <div class="mid">
+      <div class="title">Bolão <b>2026</b></div>
+      <div class="sub">Palpite os placares dos jogos. Dispute o ranking ao vivo. Login só com o nome.</div>
+    </div>
+
+    <div class="bottom">
+      <div class="flags">
+        <img src="https://flagcdn.com/w160/br.png" alt="" />
+        <img src="https://flagcdn.com/w160/ar.png" alt="" />
+        <img src="https://flagcdn.com/w160/fr.png" alt="" />
+        <img src="https://flagcdn.com/w160/gb-eng.png" alt="" />
+        <img src="https://flagcdn.com/w160/es.png" alt="" />
+        <img src="https://flagcdn.com/w160/pt.png" alt="" />
+        <img src="https://flagcdn.com/w160/de.png" alt="" />
+      </div>
+      <div class="mock">
+        <img src="https://flagcdn.com/w160/br.png" alt="" />
+        <span class="box">2</span>
+        <span class="x">×</span>
+        <span class="box">1</span>
+        <img src="https://flagcdn.com/w160/ar.png" alt="" />
+      </div>
+    </div>
+  </div>
+</body>
+</html>
